@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="styles.css">
+        <style>
+            footer {
+                position: relative;
+            }
+            
+    nav ul li a {
+    color:white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;    
+}
+    
+nav ul li a:hover { 
+    color: gold;
+    transition: .2s
+}
+
+nav ul li {
+    list-style-type: none;
+    display:inline-block;
+    padding: 10px 20px;    
+}
+
+.navbar {
+    height: 100vh;
+    width: 100%;    
+}
+    
+nav {
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 40px;
+    padding-left: 10%;
+    padding-right: 10%;
+    background-color: rgb(67, 90, 140);    
+}
+        </style>
+        <title>Update Form</title>
+        <script>
+            function verifyFirstName() {
+                firstName = document.getElementById('firstName').value;
+                if (firstName.length < 1 || firstName.length > 20 - 1) {
+                    alert("Invalid First Name")
+                }
+            }
+
+            function verifyLastName() {
+                lastName = document.getElementById('lastName').value;
+                if (lastName.length < 1 || lastName.length > 30 - 1) {
+                    alert("Invalid Last Name")
+                    return;
+                }
+            }
+            
+            function verifyUsername() {
+                userName = document.getElementById('userName').value;
+                if (!/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test(userName)) {
+                    alert("Invalid Email Address")
+                    return;
+                }
+            }
+
+            function verifyBirthdate() {
+                birthDate = document.getElementById('birthDate').value;
+                if (!/^\d{1,2}\/\d{1,2}\/\d{4}$/.test(birthDate)) {
+                    alert("Invalid Date of Birth")
+                    return;
+                }
+            }
+
+            function verifyPassword() {
+                passWord = document.getElementById('passWord').value;
+                if (passWord.length < 1 || passWord.length > 30 - 1) {
+                    alert("Invalid Password")
+                    return;
+                }
+            }
+        </script>
+    </head>
+    <body>
+        <header>
+            <img id= "teamlogo" src= "../images/stang.png"" alt="Team logo" height="100" width="100">
+            <img id="mtmercylogo" src="../images/logo.png" alt="Mount Mercy logo" height="70" width="450">
+        </header>
+
+        <div class = "navbar">
+            <nav>
+                <h1 class = "logo"> </h1>
+                <ul>
+                    <li> <a href = "../main/home.html "> Home </a> </li>
+                    <li> <a href = "../main/roster.html"> Roster </a> </li>
+                    <li> <a href = "../main/schedule.html"> Schedule </a> </li>
+                    <li> <a href = "../main/standings.html"> Standings </a> </li>
+                    <li> <a href = "../main/coaches.html"> Coaches </a> </li>
+                    <li> <a href = "../main/news.html"> News </a> </li>
+                    <li> <a href = "../main/statistics.html"> Statistics </a> </li>
+                    <li> <a href = "../merch/merchandise.html"> Shop </a> </li>
+                    <li> <a href = "./updateform.html"> Update Info </a> </li>
+                </ul>
+            </nav>
+        </div>
+
+        <form action="authupdate.php" id="foo" method="post" style="margin-top: -600px;">
+            <h1>UPDATE FORM</h1>
+            <h5>Please enter all information</h5>
+            <label for="userName">Confirm Email Address (Note: Email cannot be changed): </label>
+            <input type="email" id="userName" name="userName" onclick="" onblur="verifyUsername()">
+            <br><label for="passWord">Password: </label>
+            <input type="password" id="passWord" name="passWord" onclick="" onblur="verifyPassword()">
+            <br><label for="firstName">First Name: </label>
+            <input type="text" id="firstName" name="firstName" onclick="" onblur="verifyFirstName()">
+            <br><label for="lastName">Last Name: </label>
+            <input type="text" id="lastName" name="lastName" onclick="" onblur="verifyLastName()">
+            <br><label for="birthDate">Date of Birth: </label>
+            <input type="date" id="birthDate" name="birthDate" onclick="" onblur="verifyBirthdate()">
+            <br><input type="submit" value="Update">
+        </form>
+
+        <footer>
+            <p> Copyright © Junior Mustangs Basketball |
+            <a href = "../main/FAQ.html"> FAQ </a>
+            |
+            <a href = "../footer/terms.html"> Terms of Use </a>
+            |
+            <a href = "../footer/privacypolicy.html"> Privacy Policy </a>
+            </p>
+        </footer>
+    </body>
+</html>

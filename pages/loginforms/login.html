@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="styles.css">
+        <title>Login Form</title>
+        <script>
+            function verifyUsername() {
+                userName = document.getElementById('userName').value;
+                if (!/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test(userName)) {
+                    alert("Invalid Email Address")
+                    return;
+                }
+            }
+
+            function verifyPassword() {
+                passWord = document.getElementById('passWord').value;
+                if (passWord.length < 1 || passWord.length > 30 - 1) {
+                    alert("Invalid Password")
+                    return;
+                }
+            }
+        </script>
+    </head>
+    <body>
+        <header>
+            <img id= "teamlogo" src= "../images/stang.png"" alt="Team logo" height="100" width="100">
+            <img id="mtmercylogo" src="../images/logo.png" alt="Mount Mercy logo" height="70" width="450">
+        </header>
+
+        <form action="authlogin.php" id="foo" method="post">
+            <h1>LOGIN</h1>
+            <label for="userName">Email Address: </label>
+            <input type="email" id="userName" name="userName" onclick="" onblur="verifyUsername()">
+            <br><label for="passWord">Password: </label>
+            <input type="password" id="passWord" name="passWord" onclick="" onblur="verifyPassword()">
+            <br><input type="submit" value="Login">
+        </form>
+
+        <footer>
+            <p> Copyright © Junior Mustangs Basketball |
+            <a href = "../main/FAQ.html"> FAQ </a>
+            |
+            <a href = "../footer/terms.html"> Terms of Use </a>
+            |
+            <a href = "../footer/privacypolicy.html"> Privacy Policy </a>
+            </p>
+        </footer>
+    </body>
+</html>

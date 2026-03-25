@@ -1,0 +1,120 @@
+*{
+	padding: 0;
+	margin: 0;
+	box-sizing: border-box;
+}
+body{
+	background-color: rgb(67, 90, 140);
+}
+.home{
+	min-height:150px;
+	text-align: center;
+	background-color: rgb(235, 210, 52);
+	padding: 25px;
+}
+.home h1{
+	color:white;
+	padding:20px;
+	font-style: italic;
+	font-weight: bold;
+	font-size: 50px;
+}
+.home p{
+	color:white;
+	font-style: italic;
+	font-weight: bold;
+	font-size: 30px;
+}
+
+
+.navbar{
+	height: 100vh;
+	width: 100%;
+}
+nav{
+	display:flex;
+	align-items: center;
+	justify-content: space-between;
+	padding-top: 40px;
+	padding-left: 10%;
+	padding-right: 10%;
+	background-color: rgb(67, 90, 140);
+}
+
+.logo{
+	color: white;
+	font-size:30px;
+	float: left;
+}
+
+nav ul li {
+	list-style-type: none;
+	display:inline-block;
+	padding: 10px 20px;
+	
+}
+
+
+nav ul li a {
+	color:white;
+	text-decoration: none;
+	font-weight: bold;
+	font-size: 15px;
+}
+
+
+nav ul li a:hover {
+	color: gold;
+	transition: .2s
+}
+#teamlogo{
+	width: 150px;
+    margin-top: -50px;
+    border-radius: 50%;
+    border: solid 2px white;
+    opacity: 1;
+	float: left;
+	margin-left: 100px;
+}
+
+.standingsbox{
+	min-height: 800px;
+	width:1200px;
+	background-color: white;
+	margin: auto;
+}
+.standingsbox h1{
+	background-color: rgb(235, 210, 52);
+	text-align: center;
+	color: white;
+	
+}
+
+.schedule th {
+	color: rgb(67, 90, 140);
+	font-size: 40px;
+	font-weight: bold;
+	
+}
+
+.schedule td {
+	color: rgb(67, 90, 140);
+	font-size: 20px;
+	font-weight: bold;
+	text-align: center;
+	padding: 15px;
+	
+}
+.footer{
+	min-height: 50px;
+	background-color: rgb(235, 210, 52);
+	text-align: center;
+	color:white;
+}
+.footer p {
+	font-size: 20px;
+}
+	
+	
+		
+		

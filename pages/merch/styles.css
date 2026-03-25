@@ -1,0 +1,115 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(67, 90, 140);   
+}
+
+header img {
+    display: flexbox;
+    margin-left: 15px;
+}
+    
+header {
+    min-height:150px;
+    background-color: rgb(235, 210, 52);
+    padding: 25px;  
+}
+    
+header h1 { 
+    color:white;
+    padding:20px;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 50px;
+}
+    
+header p {
+    color:white;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 30px;
+}
+
+footer {
+    min-height: 50px;
+    background-color: rgb(235, 210, 52);
+    text-align: center;
+    color:white; 
+    position:static;
+    bottom:0px;
+    width:100%;
+}
+    
+footer p {
+    font-size: 20px;
+}
+
+h2 {
+    width: 100%; 
+    text-align: center; 
+    border-bottom: 1px solid white; 
+    color: white;
+    line-height: 0.1em;
+    margin: 10px 0 20px; 
+ } 
+ 
+ h2 span { 
+     background:rgb(67, 90, 140); 
+     padding:0 10px; 
+ }
+
+ .merchdisplay {
+    margin-top: 20px;
+    text-align: center;
+ }
+
+ .textformerch{
+    font-size: x-large;
+    margin-bottom: 20px;
+ }
+
+ .textformerch a {
+    margin-left: 250px;
+    color: white;
+ }
+
+ nav ul li a {
+    color:white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 15px;    
+}
+    
+nav ul li a:hover { 
+    color: gold;
+    transition: .2s
+}
+
+nav ul li {
+    list-style-type: none;
+    display:inline-block;
+    padding: 10px 20px;    
+}
+
+.navbar {
+    height: 100vh;
+    width: 100%;    
+}
+    
+nav {
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 40px;
+    padding-left: 10%;
+    padding-right: 10%;
+    background-color: rgb(67, 90, 140);    
+}
+
+.merchimage {
+    margin-top: -575px;
+}
